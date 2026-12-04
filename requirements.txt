@@ -1,0 +1,9 @@
+polars
+pyarrow
+pandas
+scikit-learn
+pytest
+gradio
+matplotlib
+joblib
+tabicl
